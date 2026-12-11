@@ -2,15 +2,13 @@
 
 I build consumer products that acquire their own users, and I build them with AI.
 
-From 2018 to 2025 I was Founding GM & Head of Product at AppSumo Originals. **I took 10+ products from zero to 1.22M+ registered accounts in 200+ countries and territories**, competing with Calendly, DocuSign, Mailchimp, and other big names — but with a fraction of the budget. I once beat Notion for #1 Product of the Day on Product Hunt.
+From 2018 to 2025 I was Founding GM & Head of Product at AppSumo Originals. **I took 9 products from zero to 1.22M+ registered accounts in 200+ countries and territories**, competing with Calendly, DocuSign, Mailchimp, and other big names — but with a fraction of the budget. I once beat Notion for #1 Product of the Day on Product Hunt.
 
 **Multiple products I built crossed $1M in revenue** and the flagship, TidyCal, has about 450K accounts and has processed $30M+ in payments for its users.
 
-Since then, I've been a Fractional Head of Product & Growth. I've merged 600+ PRs in 2026 with Claude Code and Codex, and I'm a top-ranked builder on Lovable and a [Level 3 Proficient Builder, top 10%](https://replit-certifications.replit.app/dkships) on Replit.
+Since then, I've been a Fractional Head of Product & Growth. I've merged 850+ PRs with Claude Code and Codex since January 2026, and I'm a top-ranked builder on Lovable and a [Level 3 Proficient Builder, top 10%](https://replit-certifications.replit.app/dkships) on Replit.
 
-Today, I help define strategy, write specs, built prototypes, run LLM evals and smoke tests, ship much of the code myself, and measure and iterate to drive results. My focus is on 0-to-1 and 1-to-scale. My client roster this year is AppSumo, FOUND, Table22, and SendOwl.
-
-Open to: Full-time or fractional product leadership roles frontier AI and AI-native companies. If your AI product needs its first, or next, million users, [let's talk](https://linkedin.com/in/thedmkelly).
+Today, I work directly with founders and teams to define strategy, write specs, build prototypes, run LLM evals and smoke tests, ship much of the code myself, and measure and iterate to drive results. My focus is on 0-to-1 and 1-to-scale. My clients: AppSumo, FOUND, Table22, SendOwl, and Zeen (STAQ).
 
 #### What I'm building
 
