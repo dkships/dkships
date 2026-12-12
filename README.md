@@ -8,7 +8,7 @@ From 2018 to 2025 I was Founding GM & Head of Product at AppSumo Originals. **I 
 
 Since then, I've been a Fractional Head of Product & Growth. I've merged 850+ PRs with Claude Code and Codex since January 2026, and I'm a top-ranked builder on Lovable and a [Level 3 Proficient Builder, top 10%](https://replit-certifications.replit.app/dkships) on Replit.
 
-Today, I work directly with founders and teams to define strategy, write specs, build prototypes, run LLM evals and smoke tests, ship much of the code myself, and measure and iterate to drive results. My focus is on 0-to-1 and 1-to-scale. My clients: AppSumo, FOUND, Table22, SendOwl, and Zeen (STAQ).
+Today, I work directly with founders and teams to define strategy, write specs, build prototypes, run LLM evals and smoke tests, ship much of the code myself, and measure and iterate to drive results. My focus is on 0-to-1 and 1-to-scale. My clients: AppSumo, FOUND, Table22, SendOwl, and Zeen (Staq).
 
 #### What I'm building
 
